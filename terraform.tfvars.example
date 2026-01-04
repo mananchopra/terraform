@@ -1,0 +1,11 @@
+# Copy this file to terraform.tfvars and fill in your actual values
+# terraform.tfvars is gitignored and won't be committed
+
+# Your GCP Project ID (find it in GCP Console or run: gcloud config get-value project)
+gcp_project_id = "your-project-id-here"
+
+# GCP Region where resources will be created
+gcp_region = "us-central1"
+
+# Number of isolated sandboxes to provision
+sandbox_count = 1
